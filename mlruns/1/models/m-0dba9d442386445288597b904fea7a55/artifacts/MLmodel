@@ -1,0 +1,23 @@
+artifact_path: /Volumes/AI_Projects_Production/LifeCycle_Projects/1_ML_Experiment_Tracking_with_MLFlow/mlruns/1/models/m-0dba9d442386445288597b904fea7a55/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.11.14
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.5.1
+mlflow_version: 3.7.0
+model_id: m-0dba9d442386445288597b904fea7a55
+model_size_bytes: 18256
+model_uuid: m-0dba9d442386445288597b904fea7a55
+prompts: null
+run_id: 8c6ead231ab3465e98d6ad592934452d
+utc_time_created: '2025-12-15 10:32:32.361473'

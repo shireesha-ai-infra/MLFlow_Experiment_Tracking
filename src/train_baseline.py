@@ -29,4 +29,4 @@ with mlflow.start_run(run_name="baseline-linear-regression"):
     mlflow.log_param("model_type", "LinearRegression")
     mlflow.log_metric("mse", mse)
 
-    mlflow.sklearn.log_model(model, "model")
+    mlflow.sklearn.log_model(model, name="Linear_Regression_model")
